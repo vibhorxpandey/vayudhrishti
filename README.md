@@ -1,4 +1,4 @@
-# 🌪️ VayuDrishti (Eye on the Wind)
+# VayuDrishti (Eye on the Wind)
 
 <p align="center">
   <em>A hyperlocal, multi-modal pollution intelligence platform for city administrators.</em>
@@ -12,14 +12,14 @@
 
 ---
 
-## 🚨 The Problem: Why is this necessary?
+## The Problem: Why is this necessary?
 
 Currently, city administrators and pollution control boards suffer from **"Pollution Blindness"**. 
 While cities may have 5-10 highly accurate Continuous Ambient Air Quality Monitoring Stations (CAAQMS), these stations only provide a macro-level average. A city average of 92 AQI completely masks the reality of a localized garbage fire or a severe construction dust cloud generating 400+ AQI in a specific ward. 
 
 Without granular, real-time data, administrators are forced into reactive, city-wide bans instead of proactive, surgical interventions. 
 
-## 💡 The Solution & Benefits
+## The Solution & Benefits
 
 **VayuDrishti** fuses three disparate data signals into one cohesive "Mission Control" dashboard:
 1. **Dense Low-Cost Sensor Networks:** Tracks micro-variations across every city block.
@@ -33,7 +33,7 @@ Without granular, real-time data, administrators are forced into reactive, city-
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 graph TD
@@ -78,7 +78,7 @@ graph TD
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 *   **Frontend:** Next.js 14, React Three Fiber, Deck.GL, Framer Motion
 *   **Backend:** Python 3, FastAPI, LightGBM, Pandas
