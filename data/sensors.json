@@ -1,0 +1,182 @@
+[
+  {
+    "id": "SEN-A1",
+    "ward": "W04",
+    "lat": 25.441,
+    "lng": 83.063,
+    "role": "hotspot_a",
+    "type": "low_cost",
+    "name": "Rajiv Nagar Dump NW"
+  },
+  {
+    "id": "SEN-A2",
+    "ward": "W04",
+    "lat": 25.438,
+    "lng": 83.067,
+    "role": "hotspot_a",
+    "type": "low_cost",
+    "name": "Rajiv Nagar Dump SE"
+  },
+  {
+    "id": "SEN-A3",
+    "ward": "W04",
+    "lat": 25.443,
+    "lng": 83.069,
+    "role": "hotspot_a",
+    "type": "low_cost",
+    "name": "Rajiv Nagar School"
+  },
+  {
+    "id": "SEN-B1",
+    "ward": "W05",
+    "lat": 25.424,
+    "lng": 83.073,
+    "role": "hotspot_b",
+    "type": "low_cost",
+    "name": "Nehru Ind Gate"
+  },
+  {
+    "id": "SEN-B2",
+    "ward": "W05",
+    "lat": 25.427,
+    "lng": 83.077,
+    "role": "hotspot_b",
+    "type": "low_cost",
+    "name": "Nehru Ind Kiln Rd"
+  },
+  {
+    "id": "SEN-B3",
+    "ward": "W05",
+    "lat": 25.422,
+    "lng": 83.079,
+    "role": "hotspot_b",
+    "type": "low_cost",
+    "name": "Nehru Ind South"
+  },
+  {
+    "id": "SEN-C1",
+    "ward": "W06",
+    "lat": 25.459,
+    "lng": 83.072,
+    "role": "hotspot_c",
+    "type": "low_cost",
+    "name": "Subhash Marg NH Junction"
+  },
+  {
+    "id": "SEN-C2",
+    "ward": "W06",
+    "lat": 25.462,
+    "lng": 83.068,
+    "role": "hotspot_c",
+    "type": "low_cost",
+    "name": "Subhash Marg Flyover"
+  },
+  {
+    "id": "SEN-D1",
+    "ward": "W08",
+    "lat": 25.45,
+    "lng": 83.045,
+    "role": "drift",
+    "type": "low_cost",
+    "name": "Patel Vihar Park (FAULTY)"
+  },
+  {
+    "id": "SEN-CLN",
+    "ward": "W01",
+    "lat": 25.474,
+    "lng": 83.032,
+    "role": "clean",
+    "type": "low_cost",
+    "name": "Shivaji Nagar Garden"
+  },
+  {
+    "id": "SEN-06",
+    "ward": "W02",
+    "lat": 25.466,
+    "lng": 83.053,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Ambedkar Colony Main"
+  },
+  {
+    "id": "SEN-07",
+    "ward": "W03",
+    "lat": 25.454,
+    "lng": 83.042,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Gandhi Chowk Market"
+  },
+  {
+    "id": "SEN-08",
+    "ward": "W07",
+    "lat": 25.436,
+    "lng": 83.037,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Lohia Basti Center"
+  },
+  {
+    "id": "SEN-09",
+    "ward": "W08",
+    "lat": 25.448,
+    "lng": 83.052,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Patel Vihar Market"
+  },
+  {
+    "id": "SEN-10",
+    "ward": "W09",
+    "lat": 25.471,
+    "lng": 83.063,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Tilak Mohalla Temple"
+  },
+  {
+    "id": "SEN-11",
+    "ward": "W10",
+    "lat": 25.432,
+    "lng": 83.048,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Sarojini Colony Gate"
+  },
+  {
+    "id": "SEN-12",
+    "ward": "W03",
+    "lat": 25.457,
+    "lng": 83.044,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Gandhi Chowk North"
+  },
+  {
+    "id": "SEN-13",
+    "ward": "W09",
+    "lat": 25.468,
+    "lng": 83.06,
+    "role": "normal",
+    "type": "low_cost",
+    "name": "Tilak Mohalla West"
+  },
+  {
+    "id": "CPCB-01",
+    "ward": "W08",
+    "lat": 25.455,
+    "lng": 83.05,
+    "role": "cpcb",
+    "type": "cpcb_official",
+    "name": "CPCB Gangapur East Central"
+  },
+  {
+    "id": "CPCB-02",
+    "ward": "W04",
+    "lat": 25.442,
+    "lng": 83.058,
+    "role": "cpcb",
+    "type": "cpcb_official",
+    "name": "CPCB Gangapur East East"
+  }
+]

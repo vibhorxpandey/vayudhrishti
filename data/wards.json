@@ -1,0 +1,332 @@
+[
+  {
+    "id": "W01",
+    "name": "Shivaji Nagar",
+    "name_hi": "शिवाजी नगर",
+    "role": "clean_control",
+    "centroid": [
+      25.475,
+      83.03
+    ],
+    "desc": "Well-maintained residential, parks, low traffic",
+    "polygon": [
+      [
+        25.470000000000002,
+        83.024
+      ],
+      [
+        25.470000000000002,
+        83.036
+      ],
+      [
+        25.48,
+        83.036
+      ],
+      [
+        25.48,
+        83.024
+      ],
+      [
+        25.470000000000002,
+        83.024
+      ]
+    ]
+  },
+  {
+    "id": "W02",
+    "name": "Ambedkar Colony",
+    "name_hi": "अम्बेडकर कॉलोनी",
+    "role": "residential",
+    "centroid": [
+      25.465,
+      83.055
+    ],
+    "desc": "Dense residential, small shops",
+    "polygon": [
+      [
+        25.46,
+        83.049
+      ],
+      [
+        25.46,
+        83.061
+      ],
+      [
+        25.47,
+        83.061
+      ],
+      [
+        25.47,
+        83.049
+      ],
+      [
+        25.46,
+        83.049
+      ]
+    ]
+  },
+  {
+    "id": "W03",
+    "name": "Gandhi Chowk",
+    "name_hi": "गांधी चौक",
+    "role": "commercial",
+    "centroid": [
+      25.455,
+      83.04
+    ],
+    "desc": "Central market, heavy traffic",
+    "polygon": [
+      [
+        25.45,
+        83.034
+      ],
+      [
+        25.45,
+        83.046
+      ],
+      [
+        25.459999999999997,
+        83.046
+      ],
+      [
+        25.459999999999997,
+        83.034
+      ],
+      [
+        25.45,
+        83.034
+      ]
+    ]
+  },
+  {
+    "id": "W04",
+    "name": "Rajiv Nagar",
+    "name_hi": "राजीव नगर",
+    "role": "hotspot_a_garbage",
+    "centroid": [
+      25.44,
+      83.065
+    ],
+    "desc": "Unauthorized garbage dump site, evening burning common",
+    "polygon": [
+      [
+        25.435000000000002,
+        83.059
+      ],
+      [
+        25.435000000000002,
+        83.071
+      ],
+      [
+        25.445,
+        83.071
+      ],
+      [
+        25.445,
+        83.059
+      ],
+      [
+        25.435000000000002,
+        83.059
+      ]
+    ]
+  },
+  {
+    "id": "W05",
+    "name": "Nehru Industrial Area",
+    "name_hi": "नेहरू औद्योगिक क्षेत्र",
+    "role": "hotspot_b_industrial",
+    "centroid": [
+      25.425,
+      83.075
+    ],
+    "desc": "Small-scale factories, brick kilns, regulatory evasion at night",
+    "polygon": [
+      [
+        25.42,
+        83.069
+      ],
+      [
+        25.42,
+        83.081
+      ],
+      [
+        25.43,
+        83.081
+      ],
+      [
+        25.43,
+        83.069
+      ],
+      [
+        25.42,
+        83.069
+      ]
+    ]
+  },
+  {
+    "id": "W06",
+    "name": "Subhash Marg",
+    "name_hi": "सुभाष मार्ग",
+    "role": "hotspot_c_construction",
+    "centroid": [
+      25.46,
+      83.07
+    ],
+    "desc": "Active NH highway widening, heavy earthmoving",
+    "polygon": [
+      [
+        25.455000000000002,
+        83.064
+      ],
+      [
+        25.455000000000002,
+        83.076
+      ],
+      [
+        25.465,
+        83.076
+      ],
+      [
+        25.465,
+        83.064
+      ],
+      [
+        25.455000000000002,
+        83.064
+      ]
+    ]
+  },
+  {
+    "id": "W07",
+    "name": "Lohia Basti",
+    "name_hi": "लोहिया बस्ती",
+    "role": "residential_low_income",
+    "centroid": [
+      25.435,
+      83.035
+    ],
+    "desc": "Dense low-income housing",
+    "polygon": [
+      [
+        25.43,
+        83.029
+      ],
+      [
+        25.43,
+        83.041
+      ],
+      [
+        25.439999999999998,
+        83.041
+      ],
+      [
+        25.439999999999998,
+        83.029
+      ],
+      [
+        25.43,
+        83.029
+      ]
+    ]
+  },
+  {
+    "id": "W08",
+    "name": "Patel Vihar",
+    "name_hi": "पटेल विहार",
+    "role": "residential_mixed",
+    "centroid": [
+      25.45,
+      83.05
+    ],
+    "desc": "Mixed residential-commercial",
+    "polygon": [
+      [
+        25.445,
+        83.044
+      ],
+      [
+        25.445,
+        83.056
+      ],
+      [
+        25.455,
+        83.056
+      ],
+      [
+        25.455,
+        83.044
+      ],
+      [
+        25.445,
+        83.044
+      ]
+    ]
+  },
+  {
+    "id": "W09",
+    "name": "Tilak Mohalla",
+    "name_hi": "तिलक मोहल्ला",
+    "role": "residential",
+    "centroid": [
+      25.47,
+      83.063
+    ],
+    "desc": "Old residential quarter",
+    "polygon": [
+      [
+        25.465,
+        83.057
+      ],
+      [
+        25.465,
+        83.069
+      ],
+      [
+        25.474999999999998,
+        83.069
+      ],
+      [
+        25.474999999999998,
+        83.057
+      ],
+      [
+        25.465,
+        83.057
+      ]
+    ]
+  },
+  {
+    "id": "W10",
+    "name": "Sarojini Colony",
+    "name_hi": "सरोजिनी कॉलोनी",
+    "role": "residential",
+    "centroid": [
+      25.432,
+      83.048
+    ],
+    "desc": "Mid-income residential",
+    "polygon": [
+      [
+        25.427,
+        83.042
+      ],
+      [
+        25.427,
+        83.054
+      ],
+      [
+        25.436999999999998,
+        83.054
+      ],
+      [
+        25.436999999999998,
+        83.042
+      ],
+      [
+        25.427,
+        83.042
+      ]
+    ]
+  }
+]
